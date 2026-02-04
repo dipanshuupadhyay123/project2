@@ -1,4 +1,16 @@
-# New Project 
+# Amazon Frontend Clone 
 
-This project was created form local system
-Created by Dipanshu Upadhyay.
+This is a frontend clone of Amazon website.
+
+## Features
+- Responsive UI
+- Product cards
+- Navbar
+
+## Technologies
+- HTML
+- CSS
+- JavaScript
+
+## How to Run
+Open index.html in browser
